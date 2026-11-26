@@ -1,0 +1,45 @@
+CONSULTING SERVICES AGREEMENT
+
+This Consulting Services Agreement (the "Agreement") is made on 15 April 2026 between Lotus Analytics LLP, Hyderabad ("Consultant"), and Meridian Foods Ltd., Chennai ("Client"). This is a fictional sample contract created for testing.
+
+1. SCOPE OF SERVICES
+1.1 Consultant shall provide data analytics and dashboard development services as described in each Statement of Work ("SOW") signed by both parties.
+1.2 Each SOW will list the deliverables, milestones and fees for that piece of work.
+
+2. TERM
+2.1 This Agreement starts on the date above and continues for twelve (12) months.
+2.2 The Agreement may be renewed only by mutual written agreement of both parties. Nothing in this Agreement creates an obligation to renew.
+
+3. FEES AND PAYMENT
+3.1 Client shall pay each undisputed invoice within thirty (30) days of receipt.
+3.2 Late payments shall carry simple interest of one percent (1%) per month.
+3.3 Client may dispute an invoice in good faith by giving written reasons within fifteen (15) days of receipt.
+
+4. TERMINATION
+4.1 Either party may terminate this Agreement for convenience by giving thirty (30) days' written notice to the other party.
+4.2 Either party may terminate this Agreement if the other party commits a material breach and does not cure it within fifteen (15) days of written notice.
+4.3 On termination, Client shall pay for services properly performed up to the termination date.
+
+5. CONFIDENTIALITY
+5.1 Each party shall keep the other party's confidential information secret and use it only for the purposes of this Agreement.
+5.2 These obligations last for five (5) years after termination, and for trade secrets for as long as they remain trade secrets.
+
+6. INTELLECTUAL PROPERTY
+6.1 Each party retains ownership of the intellectual property it owned before this Agreement.
+6.2 All deliverables created specifically for Client under an SOW shall be owned by Client upon full payment of the related fees.
+6.3 Consultant may continue to use its general know-how, tools and templates that do not contain Client's confidential information.
+
+7. INDEMNIFICATION
+7.1 Each party shall indemnify the other party against third-party claims to the extent caused by the indemnifying party's breach of this Agreement, negligence or wilful misconduct.
+
+8. LIMITATION OF LIABILITY
+8.1 Each party's aggregate liability under this Agreement shall not exceed the total fees paid or payable in the twelve (12) months preceding the claim.
+8.2 This cap does not apply to breaches of confidentiality or to indemnification obligations.
+
+9. NON-SOLICITATION
+9.1 During the term and for twelve (12) months afterwards, neither party shall actively solicit for employment any employee of the other party who worked on the services. General job advertisements are not solicitation.
+
+10. GOVERNING LAW
+10.1 This Agreement is governed by the laws of India, and the courts at Chennai shall have jurisdiction.
+
+Signed for Consultant: ____________        Signed for Client: ____________

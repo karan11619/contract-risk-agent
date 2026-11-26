@@ -1,0 +1,40 @@
+WAREHOUSING AND DISTRIBUTION SERVICES AGREEMENT
+
+This Agreement is made on 20 September 2026 between Arcline Logistics Pvt. Ltd., Bengaluru ("Provider"), and Kaveri Foods Pvt. Ltd., Mysuru ("Customer"). This is a fictional sample contract created for testing.
+
+1. SERVICES
+1.1 Provider shall store, pick, pack and dispatch Customer's packaged food products from its Hoskote warehouse.
+1.2 Provider shall maintain temperature logs and share them with Customer weekly.
+
+2. TERM
+2.1 This Agreement runs for a fixed period of two (2) years from the date above.
+2.2 There is no automatic extension. Any extension must be agreed in writing and signed by both parties.
+
+3. CHARGES
+3.1 Customer shall pay Provider's monthly invoice within forty-five (45) days of receipt.
+3.2 Late payments carry interest at one percent (1%) per month.
+
+4. TERMINATION
+4.1 Either party may terminate this Agreement for convenience by giving sixty (60) days' written notice.
+4.2 Either party may terminate this Agreement for material breach that is not remedied within thirty (30) days of written notice.
+
+5. CONFIDENTIALITY
+5.1 Each party shall keep the other party's confidential information confidential and use it only for this Agreement.
+5.2 These obligations survive for two (2) years after termination.
+
+6. DATA AND INTELLECTUAL PROPERTY
+6.1 Each party keeps ownership of its existing intellectual property.
+6.2 Customer owns its product, inventory and order data.
+6.3 Provider may use Customer's shipment and inventory data for any purpose, including in analytics products that Provider sells to other companies.
+
+7. INDEMNITY
+7.1 Each party shall indemnify the other against third-party claims caused by its own negligence or breach of this Agreement.
+
+8. LIMITATION OF LIABILITY
+8.1 The total liability of each party under this Agreement is limited to the charges paid in the six (6) months before the claim.
+8.2 This limit does not apply to death or personal injury caused by negligence.
+
+9. GOVERNING LAW
+9.1 This Agreement is governed by the laws of India. The courts at Bengaluru have jurisdiction.
+
+Signed for Provider: ____________        Signed for Customer: ____________

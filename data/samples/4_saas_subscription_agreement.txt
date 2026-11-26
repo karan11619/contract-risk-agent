@@ -1,0 +1,46 @@
+SOFTWARE SUBSCRIPTION AGREEMENT
+
+This Software Subscription Agreement (the "Agreement") is made on 10 August 2026 between Quillstack Software Inc. ("Vendor") and Greenfield Logistics Pvt. Ltd., Ahmedabad ("Subscriber"). This is a fictional sample contract created for testing.
+
+1. SUBSCRIPTION
+1.1 Vendor grants Subscriber a non-exclusive right to use the Quillstack fleet-planning software (the "Software") for its internal business purposes during the term.
+1.2 Subscriber may add user seats at the then-current price.
+
+2. TERM AND RENEWAL
+2.1 The initial term is one (1) year from the date above.
+2.2 This Agreement shall automatically renew for successive one (1) year terms unless either party gives written notice of non-renewal at least thirty (30) days before the end of the current term.
+2.3 Vendor may increase fees for a renewal term by up to five percent (5%) by giving at least sixty (60) days' notice before the renewal date.
+
+3. FEES AND PAYMENT
+3.1 Subscription fees are invoiced annually in advance.
+3.2 Subscriber shall pay each invoice within twenty (20) days of the invoice date.
+3.3 Overdue amounts carry interest of one and a half percent (1.5%) per month.
+
+4. TERMINATION
+4.1 Either party may terminate this Agreement if the other party commits a material breach that is not cured within thirty (30) days of written notice.
+4.2 Vendor may terminate this Agreement for convenience by giving ninety (90) days' written notice, in which case Vendor shall refund any prepaid fees for the unused period.
+4.3 Subscriber may not terminate this Agreement for convenience during a term.
+
+5. CONFIDENTIALITY
+5.1 Each party shall protect the other party's confidential information using reasonable care and shall not disclose it to third parties.
+5.2 These obligations continue for three (3) years after the Agreement ends.
+
+6. INTELLECTUAL PROPERTY AND DATA
+6.1 Vendor owns the Software and all improvements to it.
+6.2 Subscriber owns all data it enters into the Software ("Subscriber Data").
+6.3 Vendor may use aggregated and anonymised usage statistics to improve the Software.
+
+7. INDEMNIFICATION
+7.1 Vendor shall indemnify Subscriber against third-party claims that the Software infringes their intellectual property rights.
+7.2 Subscriber shall indemnify Vendor against third-party claims arising from Subscriber Data or Subscriber's breach of this Agreement.
+
+8. LIMITATION OF LIABILITY
+8.1 Each party's total liability under this Agreement shall not exceed the fees paid by Subscriber in the three (3) months preceding the claim.
+
+9. RESTRICTIONS
+9.1 During the term and for six (6) months afterwards, Subscriber shall not develop or sell a fleet-planning software product that competes with the Software.
+
+10. GOVERNING LAW
+10.1 This Agreement is governed by the laws of India, and the courts at Ahmedabad shall have jurisdiction.
+
+Signed for Vendor: ____________        Signed for Subscriber: ____________

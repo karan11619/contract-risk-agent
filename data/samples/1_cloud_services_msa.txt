@@ -1,0 +1,47 @@
+MASTER SERVICES AGREEMENT
+
+This Master Services Agreement (the "Agreement") is entered into on 1 March 2026 (the "Effective Date") between Nimbus Cloud Solutions Pvt. Ltd., a company registered in Bengaluru, India ("Provider"), and Riverside Retail Pvt. Ltd., a company registered in Pune, India ("Customer"). This is a fictional sample contract created for testing.
+
+1. DEFINITIONS
+1.1 "Services" means the cloud hosting, managed database and support services described in Schedule A.
+1.2 "Customer Data" means all data uploaded, stored or processed by Customer using the Services.
+1.3 "Confidential Information" means any non-public business, technical or financial information disclosed by Provider.
+
+2. SERVICES
+2.1 Provider shall make the Services available to Customer in accordance with the service levels in Schedule B.
+2.2 Provider may modify the features of the Services from time to time without notice to Customer.
+
+3. TERM AND RENEWAL
+3.1 This Agreement begins on the Effective Date and continues for an initial term of three (3) years.
+3.2 Thereafter this Agreement shall automatically renew for successive three (3) year periods unless Customer gives written notice of non-renewal at least one hundred and twenty (120) days before the end of the then-current term.
+3.3 Provider may increase the fees for any renewal term at its sole discretion.
+
+4. FEES AND PAYMENT
+4.1 Customer shall pay all invoices within ten (10) days of the invoice date.
+4.2 Any amount not paid when due shall accrue interest at five percent (5%) per month until paid in full.
+4.3 Provider may suspend the Services immediately if any invoice remains unpaid.
+
+5. TERMINATION
+5.1 Provider may terminate this Agreement for any reason by giving Customer seven (7) days' written notice.
+5.2 Customer may terminate this Agreement only if Provider commits a material breach and fails to cure that breach within ninety (90) days of receiving written notice from Customer.
+5.3 On termination, all fees for the remainder of the then-current term become immediately due.
+
+6. CONFIDENTIALITY
+6.1 Customer shall keep Provider's Confidential Information strictly confidential and shall not disclose it to any third party.
+6.2 Customer's obligations under this clause continue for one (1) year after termination of this Agreement.
+
+7. INTELLECTUAL PROPERTY
+7.1 Provider owns all rights in the Services and the underlying software.
+7.2 All data, reports, configurations and other materials created by Customer using the Services, including Customer Data, shall become the exclusive property of Provider.
+
+8. INDEMNIFICATION
+8.1 Customer shall defend, indemnify and hold harmless Provider against any and all claims, losses and expenses arising out of or relating to this Agreement, including claims caused by Provider's own negligence.
+
+9. LIMITATION OF LIABILITY
+9.1 Provider's total aggregate liability under this Agreement shall not exceed the fees paid by Customer in the one (1) month preceding the event giving rise to the claim.
+9.2 Customer's liability under this Agreement shall not be limited.
+
+10. GOVERNING LAW
+10.1 This Agreement is governed by the laws of India. The courts at Mumbai shall have exclusive jurisdiction.
+
+Signed for Provider: ____________        Signed for Customer: ____________

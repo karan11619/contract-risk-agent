@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# Windows / editors
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
+
+# Streamlit secrets (never commit)
+.streamlit/secrets.toml

@@ -1,0 +1,269 @@
+{
+  "_about": "Ground-truth answers for the sample contracts, used by evaluate.py. 'present' = the clause type exists in the contract. 'risk' = low / medium / high using the rules in playbook.json, judged for the party in 'reviewing_for'. These labels were written by hand for this project. Contracts 1-4 are the DEVELOPMENT set (the rule-based baseline was tuned on them). Contracts 5-7 are the held-out TEST set (nothing was tuned on them).",
+  "1_cloud_services_msa.txt": {
+    "reviewing_for": "Customer (Riverside Retail Pvt. Ltd.)",
+    "labels": {
+      "termination": {
+        "present": true,
+        "risk": "high"
+      },
+      "liability_cap": {
+        "present": true,
+        "risk": "high"
+      },
+      "indemnification": {
+        "present": true,
+        "risk": "high"
+      },
+      "auto_renewal": {
+        "present": true,
+        "risk": "high"
+      },
+      "payment_terms": {
+        "present": true,
+        "risk": "high"
+      },
+      "confidentiality": {
+        "present": true,
+        "risk": "high"
+      },
+      "non_compete": {
+        "present": false,
+        "risk": "none"
+      },
+      "ip_ownership": {
+        "present": true,
+        "risk": "high"
+      }
+    },
+    "split": "dev"
+  },
+  "2_analytics_consulting_agreement.txt": {
+    "reviewing_for": "Client (Meridian Foods Ltd.)",
+    "labels": {
+      "termination": {
+        "present": true,
+        "risk": "low"
+      },
+      "liability_cap": {
+        "present": true,
+        "risk": "low"
+      },
+      "indemnification": {
+        "present": true,
+        "risk": "low"
+      },
+      "auto_renewal": {
+        "present": false,
+        "risk": "none"
+      },
+      "payment_terms": {
+        "present": true,
+        "risk": "low"
+      },
+      "confidentiality": {
+        "present": true,
+        "risk": "low"
+      },
+      "non_compete": {
+        "present": false,
+        "risk": "none"
+      },
+      "ip_ownership": {
+        "present": true,
+        "risk": "low"
+      }
+    },
+    "split": "dev"
+  },
+  "3_freelance_developer_agreement.txt": {
+    "reviewing_for": "Contractor (Rohan Verma)",
+    "labels": {
+      "termination": {
+        "present": true,
+        "risk": "high"
+      },
+      "liability_cap": {
+        "present": true,
+        "risk": "high"
+      },
+      "indemnification": {
+        "present": true,
+        "risk": "medium"
+      },
+      "auto_renewal": {
+        "present": false,
+        "risk": "none"
+      },
+      "payment_terms": {
+        "present": true,
+        "risk": "high"
+      },
+      "confidentiality": {
+        "present": true,
+        "risk": "medium"
+      },
+      "non_compete": {
+        "present": true,
+        "risk": "high"
+      },
+      "ip_ownership": {
+        "present": true,
+        "risk": "high"
+      }
+    },
+    "split": "dev"
+  },
+  "4_saas_subscription_agreement.txt": {
+    "reviewing_for": "Subscriber (Greenfield Logistics Pvt. Ltd.)",
+    "labels": {
+      "termination": {
+        "present": true,
+        "risk": "medium"
+      },
+      "liability_cap": {
+        "present": true,
+        "risk": "medium"
+      },
+      "indemnification": {
+        "present": true,
+        "risk": "low"
+      },
+      "auto_renewal": {
+        "present": true,
+        "risk": "medium"
+      },
+      "payment_terms": {
+        "present": true,
+        "risk": "medium"
+      },
+      "confidentiality": {
+        "present": true,
+        "risk": "low"
+      },
+      "non_compete": {
+        "present": true,
+        "risk": "medium"
+      },
+      "ip_ownership": {
+        "present": true,
+        "risk": "low"
+      }
+    },
+    "split": "dev"
+  },
+  "5_marketing_agency_agreement.txt": {
+    "reviewing_for": "Client (Saffron Hotels Ltd.)",
+    "split": "test",
+    "labels": {
+      "termination": {
+        "present": true,
+        "risk": "high"
+      },
+      "liability_cap": {
+        "present": true,
+        "risk": "high"
+      },
+      "indemnification": {
+        "present": true,
+        "risk": "high"
+      },
+      "auto_renewal": {
+        "present": true,
+        "risk": "high"
+      },
+      "payment_terms": {
+        "present": true,
+        "risk": "high"
+      },
+      "confidentiality": {
+        "present": true,
+        "risk": "low"
+      },
+      "non_compete": {
+        "present": false,
+        "risk": "none"
+      },
+      "ip_ownership": {
+        "present": true,
+        "risk": "low"
+      }
+    }
+  },
+  "6_warehouse_services_agreement.txt": {
+    "reviewing_for": "Customer (Kaveri Foods Pvt. Ltd.)",
+    "split": "test",
+    "labels": {
+      "termination": {
+        "present": true,
+        "risk": "low"
+      },
+      "liability_cap": {
+        "present": true,
+        "risk": "medium"
+      },
+      "indemnification": {
+        "present": true,
+        "risk": "low"
+      },
+      "auto_renewal": {
+        "present": false,
+        "risk": "none"
+      },
+      "payment_terms": {
+        "present": true,
+        "risk": "low"
+      },
+      "confidentiality": {
+        "present": true,
+        "risk": "medium"
+      },
+      "non_compete": {
+        "present": false,
+        "risk": "none"
+      },
+      "ip_ownership": {
+        "present": true,
+        "risk": "medium"
+      }
+    }
+  },
+  "7_software_outsourcing_agreement.txt": {
+    "reviewing_for": "Supplier (Coralbyte Technologies Pvt. Ltd.)",
+    "split": "test",
+    "labels": {
+      "termination": {
+        "present": true,
+        "risk": "high"
+      },
+      "liability_cap": {
+        "present": true,
+        "risk": "high"
+      },
+      "indemnification": {
+        "present": true,
+        "risk": "low"
+      },
+      "auto_renewal": {
+        "present": true,
+        "risk": "medium"
+      },
+      "payment_terms": {
+        "present": true,
+        "risk": "high"
+      },
+      "confidentiality": {
+        "present": true,
+        "risk": "low"
+      },
+      "non_compete": {
+        "present": true,
+        "risk": "high"
+      },
+      "ip_ownership": {
+        "present": true,
+        "risk": "high"
+      }
+    }
+  }
+}

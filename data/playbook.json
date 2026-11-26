@@ -1,0 +1,117 @@
+{
+  "_about": "The playbook is the agent's rulebook. For each clause type it says what to look for and how to judge risk for the party we are reviewing for. Edit this file to change the agent's behaviour - no code changes needed.",
+  "clause_types": [
+    {
+      "id": "termination",
+      "name": "Termination",
+      "question": "How and when can each party end the contract?",
+      "search_queries": ["termination terminate notice end agreement", "terminate for convenience material breach cure"],
+      "detect_patterns": ["terminat"],
+      "risk_rules": {
+        "low": "Both parties can terminate on similar terms (e.g. 30+ days' notice) or for material breach with a cure period.",
+        "medium": "Termination rights are unequal, or notice / cure periods are short, but we still have a reasonable exit.",
+        "high": "The other party can terminate at any time or with less than 15 days' notice while we cannot, or we have no practical right to terminate."
+      },
+      "high_patterns": ["at any time without notice", "for any reason", "\\b[1-9] days|\\b1[0-4] days|\\(7\\)", "without notice"],
+      "medium_patterns": ["may not terminate for convenience", "for convenience"]
+    },
+    {
+      "id": "liability_cap",
+      "name": "Limitation of Liability",
+      "question": "Is each party's financial liability capped, and how fairly?",
+      "search_queries": ["limitation of liability aggregate liability shall not exceed", "liability unlimited cap fees paid"],
+      "detect_patterns": ["liabilit"],
+      "risk_rules": {
+        "low": "Mutual cap of at least 12 months' fees.",
+        "medium": "Mutual cap below 12 months' fees, or other mild imbalance.",
+        "high": "Our liability is unlimited while the other party's is capped or excluded."
+      },
+      "high_patterns": ["not be limited", "unlimited", "shall not be capped"],
+      "medium_patterns": ["three \\(3\\) months|3 months|one \\(1\\) month|1 month|six \\(6\\) months"]
+    },
+    {
+      "id": "indemnification",
+      "name": "Indemnification",
+      "question": "Who must cover the other party's losses from third-party claims?",
+      "search_queries": ["indemnify indemnification hold harmless claims", "defend indemnify losses third party claims negligence"],
+      "detect_patterns": ["indemnif"],
+      "risk_rules": {
+        "low": "Mutual, and limited to third-party claims caused by each party's own breach or negligence.",
+        "medium": "Only we indemnify, but it is limited to claims caused by our own breach or negligence.",
+        "high": "We indemnify broadly for any and all claims, including ones caused by the other party's own negligence."
+      },
+      "high_patterns": ["any and all claims", "own negligence", "howsoever arising"],
+      "medium_patterns": ["contractor shall indemnify", "customer shall indemnify", "subscriber shall indemnify"]
+    },
+    {
+      "id": "auto_renewal",
+      "name": "Automatic Renewal",
+      "question": "Does the contract renew automatically, and how hard is it to cancel?",
+      "search_queries": ["automatically renew renewal term successive periods", "renewal notice non-renewal before end of term price increase"],
+      "detect_patterns": ["automatically renew", "auto-renew", "successive"],
+      "risk_rules": {
+        "low": "Renews only if both parties agree in writing (normally recorded as not_found - there is no auto-renewal).",
+        "medium": "Auto-renews for 1 year or less, cancellable with 30-59 days' notice; any price rise is limited.",
+        "high": "Auto-renews for more than 1 year, needs 60+ days' notice to cancel, or allows unlimited price rises on renewal."
+      },
+      "high_patterns": ["three \\(3\\) year|3-year|\\b(6|9|12)\\d? days|one hundred|at its (sole )?discretion"],
+      "medium_patterns": ["thirty \\(30\\) days|30 days"]
+    },
+    {
+      "id": "payment_terms",
+      "name": "Payment Terms",
+      "question": "When must payment be made, and what penalties apply?",
+      "search_queries": ["payment invoice days fees late interest", "pay within days invoice withhold payment"],
+      "detect_patterns": ["invoice", "payment", "fees"],
+      "risk_rules": {
+        "low": "We pay within 30+ days (or are paid within 30 days); late interest is 1.5% per month or less.",
+        "medium": "We must pay within less than 30 days, or we wait 31-60 days to be paid.",
+        "high": "Late interest above 2% per month, payment can be withheld at the other party's discretion, or we wait more than 60 days to be paid."
+      },
+      "high_patterns": ["withhold payment", "sole discretion", "[3-9]% per month|five percent|\\b(sixty|60)\\b"],
+      "medium_patterns": ["\\b(10|15|20|ten|fifteen|twenty)\\b.{0,10}days"]
+    },
+    {
+      "id": "confidentiality",
+      "name": "Confidentiality",
+      "question": "Is our confidential information protected, and for how long?",
+      "search_queries": ["confidential information confidentiality disclose", "keep confidential years after termination"],
+      "detect_patterns": ["confidential"],
+      "risk_rules": {
+        "low": "Mutual protection lasting 3+ years (or indefinitely for trade secrets).",
+        "medium": "Protection is one-sided, or lasts less than 3 years.",
+        "high": "Our confidential information gets no protection, while we must protect theirs."
+      },
+      "high_patterns": ["customer shall keep provider|provider's confidential information"],
+      "medium_patterns": ["contractor shall|one \\(1\\) year|1 year"]
+    },
+    {
+      "id": "non_compete",
+      "name": "Non-Compete",
+      "question": "Are we restricted from competing or working for others?",
+      "search_queries": ["non-compete shall not compete competing business", "restrict engage provide services competitor after termination"],
+      "detect_patterns": ["compet"],
+      "risk_rules": {
+        "low": "No non-compete (record as not_found). A non-solicitation of employees is NOT a non-compete.",
+        "medium": "Non-compete of 1 year or less with a narrow scope.",
+        "high": "Non-compete longer than 1 year, or covering a broad industry or geography (e.g. worldwide)."
+      },
+      "high_patterns": ["anywhere in the world|worldwide|three \\(3\\) years|\\b[2-9] years"],
+      "medium_patterns": ["six \\(6\\) months|12 months|one \\(1\\) year"]
+    },
+    {
+      "id": "ip_ownership",
+      "name": "Intellectual Property Ownership",
+      "question": "Who owns the work, data and inventions created under the contract?",
+      "search_queries": ["intellectual property ownership deliverables work product", "assign inventions exclusive property data owned"],
+      "detect_patterns": ["intellectual property", "property of", "owns", "assign"],
+      "risk_rules": {
+        "low": "Each party keeps its pre-existing IP and data; deliverables belong to the party paying for them.",
+        "medium": "We only get a licence (not ownership) to deliverables we paid for, or the other party gets broad rights to use our data.",
+        "high": "We must hand over our own data, pre-existing IP, or unrelated personal work to the other party."
+      },
+      "high_patterns": ["prior inventions|personal projects|customer data, shall become|whether or not related"],
+      "medium_patterns": ["licen[cs]e to use"]
+    }
+  ]
+}

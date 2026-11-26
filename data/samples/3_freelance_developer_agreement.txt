@@ -1,0 +1,42 @@
+INDEPENDENT CONTRACTOR AGREEMENT
+
+This Independent Contractor Agreement (the "Agreement") is made on 2 June 2026 between BrightPath EdTech Pvt. Ltd., Noida ("Company"), and Rohan Verma, an independent software developer ("Contractor"). This is a fictional sample contract created for testing.
+
+1. ENGAGEMENT
+1.1 Company engages Contractor to design and build a mobile learning application as described in Annexure 1 (the "Project").
+1.2 Contractor is an independent contractor and not an employee of Company.
+
+2. TERM
+2.1 This Agreement begins on the date above and continues until the Project is completed and accepted by Company.
+
+3. PAYMENT
+3.1 Company shall pay Contractor a fixed fee of INR 6,00,000 in three milestone instalments.
+3.2 Company shall pay each approved invoice within sixty (60) days of approving it.
+3.3 Company may withhold payment of any instalment at its sole discretion if it is not satisfied with the quality of the work.
+
+4. TERMINATION
+4.1 Company may terminate this Agreement at any time without notice.
+4.2 Contractor may terminate this Agreement by giving Company sixty (60) days' written notice.
+4.3 If Company terminates, Contractor shall be paid only for milestones already approved.
+
+5. CONFIDENTIALITY
+5.1 Contractor shall keep all information about Company's business, students and technology confidential and shall not disclose it to anyone, during the term and at all times afterwards.
+
+6. INTELLECTUAL PROPERTY
+6.1 Contractor hereby assigns to Company all rights in the work product created for the Project.
+6.2 Contractor also assigns to Company all inventions, software and ideas conceived by Contractor during the term of this Agreement, including prior inventions and personal projects, whether or not related to Company's business.
+
+7. NON-COMPETE
+7.1 For three (3) years after this Agreement ends, Contractor shall not provide software development services to any business operating in the education technology sector anywhere in the world.
+
+8. INDEMNIFICATION
+8.1 Contractor shall indemnify Company against third-party claims arising from Contractor's breach of this Agreement or Contractor's negligence.
+
+9. LIMITATION OF LIABILITY
+9.1 Company's total liability to Contractor shall not exceed the amounts paid to Contractor in the three (3) months before the claim.
+9.2 Contractor's liability to Company shall not be limited.
+
+10. GOVERNING LAW
+10.1 This Agreement is governed by the laws of India, and the courts at Delhi shall have jurisdiction.
+
+Signed for Company: ____________        Signed by Contractor: ____________

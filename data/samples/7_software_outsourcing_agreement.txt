@@ -1,0 +1,41 @@
+SOFTWARE DEVELOPMENT OUTSOURCING AGREEMENT
+
+This Agreement is entered into on 1 October 2026 between Northstar Insurance Brokers Ltd., Mumbai ("Client"), and Coralbyte Technologies Pvt. Ltd., Coimbatore ("Supplier"). This is a fictional sample contract created for testing.
+
+1. SERVICES
+1.1 Supplier shall develop and maintain the Client's policy-comparison web portal as described in the Statement of Work.
+
+2. TERM AND RENEWAL
+2.1 The initial term is twelve (12) months.
+2.2 The Agreement will automatically renew for further twelve (12) month terms unless either party gives notice of non-renewal at least forty-five (45) days before the end of the current term.
+
+3. FEES AND PAYMENT
+3.1 Supplier shall invoice the Client monthly for work performed.
+3.2 The Client shall pay each invoice within ninety (90) days of receiving it.
+
+4. TERMINATION
+4.1 The Client may terminate this Agreement for convenience by giving ten (10) days' written notice.
+4.2 Supplier may terminate this Agreement only if the Client fails to pay an undisputed invoice for more than one hundred and twenty (120) days.
+
+5. CONFIDENTIALITY
+5.1 Each party shall keep the other party's confidential information secret for five (5) years after the Agreement ends.
+
+6. INTELLECTUAL PROPERTY
+6.1 Supplier assigns to the Client all rights in the deliverables.
+6.2 Supplier also assigns to the Client all of Supplier's pre-existing software libraries, frameworks and tools that are used in the deliverables.
+
+7. INDEMNIFICATION
+7.1 Supplier shall indemnify the Client against third-party claims caused by Supplier's negligence.
+7.2 The Client shall indemnify Supplier against third-party claims arising from materials or data supplied by the Client.
+
+8. LIMITATION OF LIABILITY
+8.1 The Client's total liability shall not exceed the fees paid in the twelve (12) months before the claim.
+8.2 Supplier's liability under this Agreement is unlimited.
+
+9. NON-COMPETITION
+9.1 For two (2) years after this Agreement ends, Supplier shall not provide software development services to any insurance broker in India.
+
+10. GOVERNING LAW
+10.1 This Agreement is governed by the laws of India, and the courts at Mumbai have jurisdiction.
+
+Signed for Client: ____________        Signed for Supplier: ____________
