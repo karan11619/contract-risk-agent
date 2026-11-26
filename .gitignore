@@ -12,3 +12,6 @@ desktop.ini
 
 # Streamlit secrets (never commit)
 .streamlit/secrets.toml
+
+# Personal learning notes (not part of submission)
+LEARN.md
