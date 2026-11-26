@@ -206,7 +206,6 @@ contract-review-agent/
 ├── setup.bat · run.bat · check_setup.bat   Windows helpers
 ├── requirements.txt
 ├── .env.example              Configuration template (copy to .env)
-├── LEARN.md                  Beginner's guide to the concepts and code
 └── README.md
 ```
 
@@ -399,5 +398,3 @@ python tests\test_agent_loop.py
 ## 15. Author
 
 **[karan11619](https://github.com/karan11619)** · Capstone project in Agentic AI, 2026.
-
-See [`LEARN.md`](LEARN.md) for a beginner-friendly explanation of every concept and file in this project.
